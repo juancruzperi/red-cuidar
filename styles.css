@@ -943,7 +943,6 @@ h1 em {
     }
 }
 
-/* Ajustes de presentación del prototipo académico. */
 .btn--respirar:active {
     background: var(--color-superficie-calma);
     transform: scale(0.98);
