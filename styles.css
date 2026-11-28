@@ -947,13 +947,23 @@ h1 em {
     background: var(--color-superficie-calma);
     transform: scale(0.98);
 }
-.herramientas .seccion-cabecera {
+.herramientas .seccion-cabecera,
+.directorio .seccion-cabecera {
     grid-template-columns: minmax(0, 1fr);
     gap: var(--espacio-sm);
     align-items: start;
 }
-.herramientas__descripcion {
+.herramientas__descripcion,
+.directorio__descripcion {
     margin-top: var(--espacio-sm);
     color: var(--color-texto-secundario);
     max-width: 65ch;
+}
+
+/* Respuesta visual de los filtros, sin modificar la selección ni el directorio. */
+.filtro:not(:disabled):hover {
+    border-color: var(--color-accion);
+}
+.filtro:not(:disabled):active {
+    transform: scale(0.96);
 }
