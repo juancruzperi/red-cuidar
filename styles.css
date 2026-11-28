@@ -942,3 +942,17 @@ h1 em {
         scroll-behavior: auto;
     }
 }
+
+/* Ajustes de presentación del prototipo académico. */
+.btn--respirar:active {
+    background: var(--color-superficie-calma);
+    transform: scale(0.98);
+}
+.herramientas .seccion-cabecera {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--espacio-sm);
+    align-items: start;
+}
+.herramientas .seccion-cabecera > p {
+    max-width: 65ch;
+}
