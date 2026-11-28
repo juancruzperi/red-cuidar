@@ -960,7 +960,6 @@ h1 em {
     max-width: 65ch;
 }
 
-/* Respuesta visual de los filtros, sin modificar la selección ni el directorio. */
 .filtro:not(:disabled):hover {
     border-color: var(--color-accion);
 }
