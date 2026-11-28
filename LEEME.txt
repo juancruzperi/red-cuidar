@@ -23,7 +23,10 @@ DECISIONES ADICIONALES
 Fuente: Segoe UI / system-ui (la familia no estaba definida en el PDF).
 El diseño gráfico y el isotipo SVG son propios de esta implementación.
 Se añadieron tonos de acción más oscuros para contrastar el texto, sin sustituir la paleta original.
-JavaScript nativo opcional (sin bibliotecas) para el ejercicio y el filtro de tarjetas.
-Sin JavaScript siguen accesibles la navegación, las guías, los recursos y las líneas de ayuda.
+Versión académica desarrollada exclusivamente en HTML y CSS propios, sin JavaScript.
+El ejercicio interactivo, el buscador y los filtros se conservan como controles visibles
+pero deshabilitados (prototipo visual). El directorio muestra todos los recursos.
+La navegación, las guías con details/summary, los enlaces y las líneas de ayuda
+siguen funcionando de forma nativa en HTML.
 Proyecto académico orientativo; no presta atención clínica. Los datos provienen de enlaces
 institucionales consultados el 28/11/2026; disponibilidad y requisitos deben confirmarse.
