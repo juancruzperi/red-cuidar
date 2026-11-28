@@ -1,72 +1,254 @@
 <!doctype html>
 <html lang="es-AR">
+
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Red Cuidar: orientación emocional y recursos públicos de salud mental para estudiantes de La Plata.">
-  <title>Red Cuidar — Un lugar para sentirte acompañado</title>
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Red Cuidar: orientación emocional y recursos públicos de salud mental para estudiantes de La Plata.">
+    <title>Red Cuidar — Un lugar para sentirte acompañado</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
 
 </head>
-<body>
-  <a class="salto" href="#contenido">Saltar al contenido</a>
-  <header class="header">
-    <div class="layout header__interior">
-      <a class="marca" href="#inicio" aria-label="Red Cuidar, inicio">
-        <img src="favicon.svg" width="42" height="42" alt="">
-        <span>red<span class="marca__acento">cuidar</span><small> SALUD MENTAL ESTUDIANTIL</small></span>
-      </a>
-      <nav class="nav" aria-label="Navegación principal">
-        <a href="#inicio">Inicio</a><a href="#herramientas">Herramientas</a><a href="#directorio">Directorio</a><a href="#nosotros">Nosotros</a>
-      </nav>
-      <a class="btn btn--crisis" href="#asistencia">Necesito ayuda <span aria-hidden="true">↗</span></a>
-    </div>
-  </header>
-  <main id="contenido" class="layout principal">
-    <section class="hero-auxilio" id="inicio" aria-labelledby="titulo-inicio">
-      <div class="hero-auxilio__mensaje">
-        <p class="sobrelinea"><span class="punto"></span> UN ESPACIO DE CUIDADO · LA PLATA</p>
-        <h1 id="titulo-inicio">No tenés que atravesarlo<br class="salto-desktop"> <em>en soledad.</em></h1>
-        <p class="hero-auxilio__bajada">Un lugar para encontrar orientación, hacer una pausa y conectar con recursos de salud mental gratuitos y públicos.</p>
-        <div class="acciones"><a class="btn btn--principal" href="#herramientas">Encontrar herramientas <span aria-hidden="true">→</span></a><a class="btn btn--contorno" href="#directorio">Buscar atención</a></div>
-        <p class="hero-auxilio__nota"><span aria-hidden="true">♡</span> Para estudiantes y jóvenes de La Plata.</p>
-      </div>
-      <article class="pasos-respiracion" aria-labelledby="titulo-respiracion">
-        <div class="respiracion__cabecera"><span class="sobrelinea">UN MOMENTO PARA VOS</span><span class="respiracion__numero" aria-hidden="true">01 / PAUSA</span></div>
-        <h2 id="titulo-respiracion">Respirá a tu ritmo</h2>
-        <div class="respiracion__visual" aria-hidden="true"><div class="orbita orbita--exterior"></div><div class="orbita orbita--media"></div><div class="orbita orbita--interior"></div><div class="respiracion__centro"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M6 17h23c7 0 7-10 1-10-4 0-5 3-5 4M6 25h33c7 0 7-10 1-10M6 33h21c7 0 7 10 1 10-4 0-5-3-5-4"/></svg></div></div>
-        <p id="fase" class="respiracion__fase">Inhalá y exhalá suavemente</p>
-        <p class="respiracion__texto">Sin forzar. Si te incomoda, volvé a tu respiración natural.</p>
-        <button class="btn btn--respirar" id="respirar" type="button" disabled aria-describedby="demo-respiracion">Comenzar ejercicio <span aria-hidden="true">▷</span></button>
-        <p class="nota-prototipo" id="demo-respiracion">Ejercicio interactivo no disponible en esta versión académica.</p>
-      </article>
-    </section>
-    <section id="herramientas" class="herramientas" aria-labelledby="titulo-herramientas">
-      <div class="seccion-cabecera"><div><p class="sobrelinea">01 / PRIMEROS AUXILIOS EMOCIONALES</p><h2 id="titulo-herramientas">Pequeños pasos, a tu ritmo.</h2></div><p>Elegí la herramienta que te resulte más cómoda en este momento.</p></div>
-      <div class="herramientas-grid">
-        <article class="tarjeta-guia"><span class="icono-guia" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 8h12a3 3 0 1 0-3-3M3 12h17a2 2 0 1 1-2 2M3 16h9a3 3 0 1 1-3 3"/></svg></span><h3>Cuando sentís ansiedad</h3><p>Buscá un lugar cómodo, apoyá los pies en el suelo y respirá sin apuro.</p><details><summary>Ver pasos de orientación</summary><ol><li>Aflojá los hombros y apoyá la espalda.</li><li>Inhalá y exhalá lentamente, sin forzar.</li><li>Si podés, hablá con alguien de confianza.</li></ol><a href="#inicio">Ir al ejercicio de respiración</a></details></article>
-        <article class="tarjeta-guia"><span class="icono-guia icono-guia--menta" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="4"/></svg></span><h3>Volver al presente</h3><p>Prestá atención a lo que te rodea, sin exigirte sentirte mejor de inmediato.</p><details><summary>Ver pasos de orientación</summary><ol><li>Observá cinco cosas que puedas ver.</li><li>Identificá cuatro sensaciones de contacto y tres sonidos.</li><li>Si te resulta cómodo, reconocé dos olores y un sabor.</li></ol></details></article>
-        <article class="tarjeta-guia"><span class="icono-guia icono-guia--menta" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 1-8 8H5l2-4a8 8 0 1 1 13-4Z"/><path d="M8 11h8m-4-4v8"/></svg></span><h3>Cuando necesitás compañía</h3><p>Podés pedir apoyo a alguien cercano o comunicarte con un servicio de salud.</p><details><summary>Ver pasos de orientación</summary><p>Podés decir: “No me estoy sintiendo bien. ¿Podés quedarte conmigo o ayudarme a buscar atención?”. Ante síntomas nuevos o intensos, buscá atención médica.</p><a href="#asistencia">Ver líneas de asistencia</a></details></article>
-      </div>
-      <p class="nota">Estas herramientas son orientativas y no reemplazan la atención profesional. <a href="https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/">Referencia sobre respiración (NHS)</a>.</p>
-    </section>
-    <section id="directorio" class="directorio" aria-labelledby="titulo-directorio">
-      <div class="seccion-cabecera"><div><p class="sobrelinea">02 / RED DE ATENCIÓN</p><h2 id="titulo-directorio">Encontrá ayuda cerca tuyo.</h2></div><p>Recursos públicos y universitarios en La Plata. Consultá requisitos y disponibilidad con cada institución.</p></div>
-      <div class="directorio__controles" id="controles" aria-describedby="demo-directorio"><label class="busqueda"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span class="sr-only">Buscar recurso</span><input class="campo-busqueda" id="buscar" type="search" disabled placeholder="Buscar por nombre o zona…"></label><div class="filtros" aria-label="Filtrar por categoría"><button type="button" class="filtro" data-filtro="todos" aria-pressed="true" disabled>Todos</button><button type="button" class="filtro" data-filtro="universidad" aria-pressed="false" disabled>UNLP</button><button type="button" class="filtro" data-filtro="centro" aria-pressed="false" disabled>Centros</button><button type="button" class="filtro" data-filtro="hospital" aria-pressed="false" disabled>Hospitales</button></div></div>
-      <p class="nota-prototipo directorio__nota-prototipo" id="demo-directorio">Buscador y filtros ilustrativos. Todos los recursos se muestran a continuación.</p>
-      <div class="directorio-grid">
-        <article class="tarjeta-recurso" data-categoria="universidad"><div class="tarjeta-recurso__interior"><div class="imagen-recurso imagen-recurso--universidad" aria-hidden="true"><svg viewBox="0 0 120 80"><path d="M12 37 60 12l48 25M20 37h80M29 42v24m21-24v24m20-24v24m21-24v24M18 69h84M12 74h96"/></svg></div><div class="tarjeta-recurso__contenido"><span class="badge-servicio">UNIVERSIDAD</span><h3>Salud Estudiantil UNLP</h3><p>Orientación y atención en salud mental para estudiantes de la universidad.</p><p class="tarjeta-recurso__ubicacion">Calle 47 N.º 380, entre 2 y 3</p><a class="enlace-recurso" href="https://unlp.edu.ar/gestion/estudiantes/bienestar-accesible/salud-estudiantil/">Consultar atención <span aria-hidden="true">↗</span><span class="sr-only"> en Salud Estudiantil UNLP</span></a></div></div></article>
-        <article class="tarjeta-recurso" data-categoria="centro"><div class="tarjeta-recurso__interior"><div class="imagen-recurso imagen-recurso--centro" aria-hidden="true"><svg viewBox="0 0 120 80"><path d="M18 68V34L60 12l42 22v34H18Zm33 0V49h18v19M39 32h42M60 22v20M9 68h102"/><path d="M27 46h12m42 0h12"/></svg></div><div class="tarjeta-recurso__contenido"><span class="badge-servicio">CENTRO COMUNITARIO</span><h3>Centro de Salud Mental La Granja</h3><p>Espacio público de atención integral en psicología y psiquiatría.</p><p class="tarjeta-recurso__ubicacion">Barrio La Granja, Melchor Romero</p><a class="enlace-recurso" href="https://www.gba.gob.ar/node/51015">Consultar información <span aria-hidden="true">↗</span><span class="sr-only"> del Centro La Granja</span></a></div></div></article>
-        <article class="tarjeta-recurso" data-categoria="hospital"><div class="tarjeta-recurso__interior"><div class="imagen-recurso imagen-recurso--hospital" aria-hidden="true"><svg viewBox="0 0 120 80"><path d="M16 70V34h24V17h40v17h24v36H16Zm35 0V55h18v15M9 70h102M60 25v17m-8-8h16M25 43h6m-6 12h6m58-12h6m-6 12h6"/></svg></div><div class="tarjeta-recurso__contenido"><span class="badge-servicio">HOSPITAL PÚBLICO</span><h3>Hospital Dr. Alejandro Korn</h3><p>Cuenta con guardia de salud mental y sala de atención en crisis.</p><p class="tarjeta-recurso__ubicacion">Melchor Romero, La Plata</p><a class="enlace-recurso" href="https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_inaugur%C3%B3_la_nueva_guardia_de_salud_mental_del_hospital_dr">Consultar información <span aria-hidden="true">↗</span><span class="sr-only"> del Hospital Alejandro Korn</span></a></div></div></article>
-      </div>
 
-      <p class="nota">Fuentes institucionales consultadas el 28/11/2026. El directorio es orientativo y no confirma turnos.</p>
-    </section>
-    <section class="sobre-red" id="nosotros" aria-labelledby="titulo-nosotros"><div><p class="sobrelinea">03 / SOBRE RED CUIDAR</p><h2 id="titulo-nosotros">Cuidarnos también<br> es construir comunidad.</h2></div><div><p>Red Cuidar es una iniciativa comunitaria digital proyectada en La Plata para acercar herramientas de orientación emocional y recursos de salud mental a estudiantes y jóvenes de 18 a 30 años.</p><p>Buscamos informar, vincular y facilitar el acceso a la atención pública, especialmente para quienes no cuentan con cobertura privada.</p><p class="nota">Proyecto académico de la UNLP. No somos un servicio de atención médica ni recibimos consultas clínicas.</p></div></section>
-  </main>
-  <footer class="footer" id="asistencia" aria-labelledby="titulo-asistencia">
-    <div class="layout footer__interior"><div class="footer__intro"><p class="sobrelinea">04 / LÍNEAS DE ASISTENCIA</p><h2 id="titulo-asistencia">Hay ayuda disponible.</h2><p>Si hay peligro inmediato, síntomas graves o riesgo de lastimarte, llamá al 911 o acudí a una guardia. No esperes a completar un ejercicio.</p></div><div class="footer__telefonos"><article class="item-emergencia"><div><h3>Emergencias</h3><p>Asistencia inmediata</p></div><a class="btn btn--crisis" href="tel:911">911 <span aria-hidden="true">↗</span></a></article><article class="item-emergencia"><div><h3>Urgencias de salud mental</h3><p>Línea nacional gratuita · 24 h</p></div><a class="btn btn--telefono" href="tel:08009990091">0800-999-0091</a></article><article class="item-emergencia"><div><h3>Orientación provincial</h3><p>Provincia de Buenos Aires</p></div><a class="btn btn--telefono" href="tel:08002225462">0800-222-5462</a></article></div><div class="footer__base"><span>Red Cuidar · Proyecto académico UNLP</span><span>Arce Victoria · Peri Juan Cruz · Hanna Mendoza</span><span><a href="https://www.argentina.gob.ar/node/9642">Emergencias</a> · <a href="https://www.argentina.gob.ar/node/513585">Línea nacional</a> · <a href="https://portal.gba.gob.ar/telefonos">Línea provincial</a></span></div></div>
-  </footer>
+<body>
+    <a class="salto" href="#contenido">Saltar al contenido</a>
+    <header class="header">
+        <div class="layout header__interior">
+            <a class="marca" href="#inicio" aria-label="Red Cuidar, inicio">
+                <img src="favicon.svg" width="42" height="42" alt="">
+                <span>red<span class="marca__acento">cuidar</span><small> SALUD MENTAL ESTUDIANTIL</small></span>
+            </a>
+            <nav class="nav" aria-label="Navegación principal">
+                <a href="#inicio">Inicio</a><a href="#herramientas">Herramientas</a><a
+                    href="#directorio">Directorio</a><a href="#nosotros">Nosotros</a>
+            </nav>
+            <a class="btn btn--crisis" href="#asistencia">Necesito ayuda <span aria-hidden="true">↗</span></a>
+        </div>
+    </header>
+    <main id="contenido" class="layout principal">
+        <section class="hero-auxilio" id="inicio" aria-labelledby="titulo-inicio">
+            <div class="hero-auxilio__mensaje">
+                <p class="sobrelinea"><span class="punto"></span> UN ESPACIO DE CUIDADO · LA PLATA</p>
+                <h1 id="titulo-inicio">No tenés que atravesarlo<br class="salto-desktop"> <em>en soledad.</em></h1>
+                <p class="hero-auxilio__bajada">Un lugar para encontrar orientación, hacer una pausa y conectar con
+                    recursos de salud mental gratuitos y públicos.</p>
+                <div class="acciones"><a class="btn btn--principal" href="#herramientas">Encontrar herramientas <span
+                            aria-hidden="true">→</span></a><a class="btn btn--contorno" href="#directorio">Buscar
+                        atención</a></div>
+                <p class="hero-auxilio__nota"><span aria-hidden="true">♡</span> Para estudiantes y jóvenes de La Plata.
+                </p>
+            </div>
+            <article class="pasos-respiracion" aria-labelledby="titulo-respiracion">
+                <div class="respiracion__cabecera"><span class="sobrelinea">UN MOMENTO PARA VOS</span><span
+                        class="respiracion__numero" aria-hidden="true">01 / PAUSA</span></div>
+                <h2 id="titulo-respiracion">Respirá a tu ritmo</h2>
+                <div class="respiracion__visual" aria-hidden="true">
+                    <div class="orbita orbita--exterior"></div>
+                    <div class="orbita orbita--media"></div>
+                    <div class="orbita orbita--interior"></div>
+                    <div class="respiracion__centro"><svg viewBox="0 0 48 48" width="40" height="40" fill="none"
+                            stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+                            <path
+                                d="M6 17h23c7 0 7-10 1-10-4 0-5 3-5 4M6 25h33c7 0 7-10 1-10M6 33h21c7 0 7 10 1 10-4 0-5-3-5-4" />
+                        </svg></div>
+                </div>
+                <p id="fase" class="respiracion__fase">Inhalá y exhalá suavemente</p>
+                <p class="respiracion__texto">Sin forzar. Si te incomoda, volvé a tu respiración natural.</p>
+                <button class="btn btn--respirar" id="respirar" type="button" disabled
+                    aria-describedby="demo-respiracion">Comenzar ejercicio <span aria-hidden="true">▷</span></button>
+                <p class="nota-prototipo" id="demo-respiracion">Ejercicio interactivo no disponible en esta versión
+                    académica.</p>
+            </article>
+        </section>
+        <section id="herramientas" class="herramientas" aria-labelledby="titulo-herramientas">
+            <div class="seccion-cabecera">
+                <div>
+                    <p class="sobrelinea">01 / PRIMEROS AUXILIOS EMOCIONALES</p>
+                    <h2 id="titulo-herramientas">Pequeños pasos, a tu ritmo.</h2>
+                </div>
+                <p>Elegí la herramienta que te resulte más cómoda en este momento.</p>
+            </div>
+            <div class="herramientas-grid">
+                <article class="tarjeta-guia"><span class="icono-guia" aria-hidden="true"><svg viewBox="0 0 24 24">
+                            <path d="M3 8h12a3 3 0 1 0-3-3M3 12h17a2 2 0 1 1-2 2M3 16h9a3 3 0 1 1-3 3" />
+                        </svg></span>
+                    <h3>Cuando sentís ansiedad</h3>
+                    <p>Buscá un lugar cómodo, apoyá los pies en el suelo y respirá sin apuro.</p>
+                    <details>
+                        <summary>Ver pasos de orientación</summary>
+                        <ol>
+                            <li>Aflojá los hombros y apoyá la espalda.</li>
+                            <li>Inhalá y exhalá lentamente, sin forzar.</li>
+                            <li>Si podés, hablá con alguien de confianza.</li>
+                        </ol><a href="#inicio">Ir al ejercicio de respiración</a>
+                    </details>
+                </article>
+                <article class="tarjeta-guia"><span class="icono-guia icono-guia--menta" aria-hidden="true"><svg
+                            viewBox="0 0 24 24">
+                            <path
+                                d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1" />
+                            <circle cx="12" cy="12" r="4" />
+                        </svg></span>
+                    <h3>Volver al presente</h3>
+                    <p>Prestá atención a lo que te rodea, sin exigirte sentirte mejor de inmediato.</p>
+                    <details>
+                        <summary>Ver pasos de orientación</summary>
+                        <ol>
+                            <li>Observá cinco cosas que puedas ver.</li>
+                            <li>Identificá cuatro sensaciones de contacto y tres sonidos.</li>
+                            <li>Si te resulta cómodo, reconocé dos olores y un sabor.</li>
+                        </ol>
+                    </details>
+                </article>
+                <article class="tarjeta-guia"><span class="icono-guia icono-guia--menta" aria-hidden="true"><svg
+                            viewBox="0 0 24 24">
+                            <path d="M20 11a8 8 0 0 1-8 8H5l2-4a8 8 0 1 1 13-4Z" />
+                            <path d="M8 11h8m-4-4v8" />
+                        </svg></span>
+                    <h3>Cuando necesitás compañía</h3>
+                    <p>Podés pedir apoyo a alguien cercano o comunicarte con un servicio de salud.</p>
+                    <details>
+                        <summary>Ver pasos de orientación</summary>
+                        <p>Podés decir: “No me estoy sintiendo bien. ¿Podés quedarte conmigo o ayudarme a buscar
+                            atención?”. Ante síntomas nuevos o intensos, buscá atención médica.</p><a
+                            href="#asistencia">Ver líneas de asistencia</a>
+                    </details>
+                </article>
+            </div>
+            <p class="nota">Estas herramientas son orientativas y no reemplazan la atención profesional. <a
+                    href="https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/">Referencia
+                    sobre respiración (NHS)</a>.</p>
+        </section>
+        <section id="directorio" class="directorio" aria-labelledby="titulo-directorio">
+            <div class="seccion-cabecera">
+                <div>
+                    <p class="sobrelinea">02 / RED DE ATENCIÓN</p>
+                    <h2 id="titulo-directorio">Encontrá ayuda cerca tuyo.</h2>
+                </div>
+                <p>Recursos públicos y universitarios en La Plata. Consultá requisitos y disponibilidad con cada
+                    institución.</p>
+            </div>
+            <div class="directorio__controles" id="controles" aria-describedby="demo-directorio"><label
+                    class="busqueda"><svg viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="10.5" cy="10.5" r="6.5" />
+                        <path d="m16 16 5 5" />
+                    </svg><span class="sr-only">Buscar recurso</span><input class="campo-busqueda" id="buscar"
+                        type="search" disabled placeholder="Buscar por nombre o zona…"></label>
+                <div class="filtros" aria-label="Filtrar por categoría"><button type="button" class="filtro"
+                        data-filtro="todos" aria-pressed="true" disabled>Todos</button><button type="button"
+                        class="filtro" data-filtro="universidad" aria-pressed="false" disabled>UNLP</button><button
+                        type="button" class="filtro" data-filtro="centro" aria-pressed="false"
+                        disabled>Centros</button><button type="button" class="filtro" data-filtro="hospital"
+                        aria-pressed="false" disabled>Hospitales</button></div>
+            </div>
+            <p class="nota-prototipo directorio__nota-prototipo" id="demo-directorio">Buscador y filtros ilustrativos.
+                Todos los recursos se muestran a continuación.</p>
+            <div class="directorio-grid">
+                <article class="tarjeta-recurso" data-categoria="universidad">
+                    <div class="tarjeta-recurso__interior">
+                        <div class="imagen-recurso imagen-recurso--universidad" aria-hidden="true"><svg
+                                viewBox="0 0 120 80">
+                                <path
+                                    d="M12 37 60 12l48 25M20 37h80M29 42v24m21-24v24m20-24v24m21-24v24M18 69h84M12 74h96" />
+                            </svg></div>
+                        <div class="tarjeta-recurso__contenido"><span class="badge-servicio">UNIVERSIDAD</span>
+                            <h3>Salud Estudiantil UNLP</h3>
+                            <p>Orientación y atención en salud mental para estudiantes de la universidad.</p>
+                            <p class="tarjeta-recurso__ubicacion">Calle 47 N.º 380, entre 2 y 3</p><a
+                                class="enlace-recurso"
+                                href="https://unlp.edu.ar/gestion/estudiantes/bienestar-accesible/salud-estudiantil/">Consultar
+                                atención <span aria-hidden="true">↗</span><span class="sr-only"> en Salud Estudiantil
+                                    UNLP</span></a>
+                        </div>
+                    </div>
+                </article>
+                <article class="tarjeta-recurso" data-categoria="centro">
+                    <div class="tarjeta-recurso__interior">
+                        <div class="imagen-recurso imagen-recurso--centro" aria-hidden="true"><svg viewBox="0 0 120 80">
+                                <path d="M18 68V34L60 12l42 22v34H18Zm33 0V49h18v19M39 32h42M60 22v20M9 68h102" />
+                                <path d="M27 46h12m42 0h12" />
+                            </svg></div>
+                        <div class="tarjeta-recurso__contenido"><span class="badge-servicio">CENTRO COMUNITARIO</span>
+                            <h3>Centro de Salud Mental La Granja</h3>
+                            <p>Espacio público de atención integral en psicología y psiquiatría.</p>
+                            <p class="tarjeta-recurso__ubicacion">Barrio La Granja, Melchor Romero</p><a
+                                class="enlace-recurso" href="https://www.gba.gob.ar/node/51015">Consultar información
+                                <span aria-hidden="true">↗</span><span class="sr-only"> del Centro La Granja</span></a>
+                        </div>
+                    </div>
+                </article>
+                <article class="tarjeta-recurso" data-categoria="hospital">
+                    <div class="tarjeta-recurso__interior">
+                        <div class="imagen-recurso imagen-recurso--hospital" aria-hidden="true"><svg
+                                viewBox="0 0 120 80">
+                                <path
+                                    d="M16 70V34h24V17h40v17h24v36H16Zm35 0V55h18v15M9 70h102M60 25v17m-8-8h16M25 43h6m-6 12h6m58-12h6m-6 12h6" />
+                            </svg></div>
+                        <div class="tarjeta-recurso__contenido"><span class="badge-servicio">HOSPITAL PÚBLICO</span>
+                            <h3>Hospital Dr. Alejandro Korn</h3>
+                            <p>Cuenta con guardia de salud mental y sala de atención en crisis.</p>
+                            <p class="tarjeta-recurso__ubicacion">Melchor Romero, La Plata</p><a class="enlace-recurso"
+                                href="https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_inaugur%C3%B3_la_nueva_guardia_de_salud_mental_del_hospital_dr">Consultar
+                                información <span aria-hidden="true">↗</span><span class="sr-only"> del Hospital
+                                    Alejandro Korn</span></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <p class="nota">Fuentes institucionales consultadas el 28/11/2026. El directorio es orientativo y no
+                confirma turnos.</p>
+        </section>
+        <section class="sobre-red" id="nosotros" aria-labelledby="titulo-nosotros">
+            <div>
+                <p class="sobrelinea">03 / SOBRE RED CUIDAR</p>
+                <h2 id="titulo-nosotros">Cuidarnos también<br> es construir comunidad.</h2>
+            </div>
+            <div>
+                <p>Red Cuidar es una iniciativa comunitaria digital proyectada en La Plata para acercar herramientas de
+                    orientación emocional y recursos de salud mental a estudiantes y jóvenes de 18 a 30 años.</p>
+                <p>Buscamos informar, vincular y facilitar el acceso a la atención pública, especialmente para quienes
+                    no cuentan con cobertura privada.</p>
+                <p class="nota">Proyecto académico de la UNLP. No somos un servicio de atención médica ni recibimos
+                    consultas clínicas.</p>
+            </div>
+        </section>
+    </main>
+    <footer class="footer" id="asistencia" aria-labelledby="titulo-asistencia">
+        <div class="layout footer__interior">
+            <div class="footer__intro">
+                <p class="sobrelinea">04 / LÍNEAS DE ASISTENCIA</p>
+                <h2 id="titulo-asistencia">Hay ayuda disponible.</h2>
+                <p>Si hay peligro inmediato, síntomas graves o riesgo de lastimarte, llamá al 911 o acudí a una guardia.
+                    No esperes a completar un ejercicio.</p>
+            </div>
+            <div class="footer__telefonos">
+                <article class="item-emergencia">
+                    <div>
+                        <h3>Emergencias</h3>
+                        <p>Asistencia inmediata</p>
+                    </div><a class="btn btn--crisis" href="tel:911">911 <span aria-hidden="true">↗</span></a>
+                </article>
+                <article class="item-emergencia">
+                    <div>
+                        <h3>Urgencias de salud mental</h3>
+                        <p>Línea nacional gratuita · 24 h</p>
+                    </div><a class="btn btn--telefono" href="tel:08009990091">0800-999-0091</a>
+                </article>
+                <article class="item-emergencia">
+                    <div>
+                        <h3>Orientación provincial</h3>
+                        <p>Provincia de Buenos Aires</p>
+                    </div><a class="btn btn--telefono" href="tel:08002225462">0800-222-5462</a>
+                </article>
+            </div>
+            <div class="footer__base"><span>Red Cuidar · Proyecto académico UNLP</span><span>Arce Victoria · Peri Juan
+                    Cruz · Hanna Mendoza</span><span><a href="https://www.argentina.gob.ar/node/9642">Emergencias</a> ·
+                    <a href="https://www.argentina.gob.ar/node/513585">Línea nacional</a> · <a
+                        href="https://portal.gba.gob.ar/telefonos">Línea provincial</a></span></div>
+        </div>
+    </footer>
 </body>
 </html>
