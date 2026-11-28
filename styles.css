@@ -29,7 +29,7 @@
   --fuente: 'Segoe UI', system-ui, -apple-system, sans-serif;
 }
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-padding-top: var(--espacio-md); }
+html { scroll-behavior: smooth; scroll-padding-top: var(--espacio-md); }
 body { margin: 0; background: var(--color-neutro-claro); color: var(--color-neutro-oscuro); font-family: var(--fuente); font-size: var(--texto-base); line-height: 1.6; }
 [hidden] { display: none !important; }
 img, svg { display: block; max-width: 100%; }
@@ -188,3 +188,6 @@ h1 em { color: var(--color-accion); font-style: normal; }
 .busqueda:has(.campo-busqueda:disabled) { cursor: not-allowed; }
 .nota-prototipo { font-size: var(--texto-pequeño); color: var(--color-texto-secundario); line-height: 1.4; }
 .directorio__nota-prototipo { margin-bottom: var(--espacio-md); }
+
+/* Respetar la preferencia de movimiento reducido también en la navegación. */
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
