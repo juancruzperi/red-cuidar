@@ -8,7 +8,7 @@
         content="Red Cuidar: orientación emocional y recursos públicos de salud mental para estudiantes de La Plata.">
     <title>Red Cuidar — Un lugar para sentirte acompañado</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="styles.css?v=2">
+    <link rel="stylesheet" href="styles.css?v=3">
 
 </head>
 
@@ -123,9 +123,9 @@
                 <div>
                     <p class="sobrelinea">RED DE ATENCIÓN</p>
                     <h2 id="titulo-directorio">Encontrá ayuda cerca tuyo.</h2>
-                </div>
-                <p>Recursos públicos y universitarios en La Plata. Consultá requisitos y disponibilidad con cada
+                    <p class="directorio__descripcion">Recursos públicos y universitarios en La Plata. Consultá requisitos y disponibilidad con cada
                     institución.</p>
+                </div>
             </div>
             <div class="directorio__controles" id="controles" aria-describedby="demo-directorio"><label
                     class="busqueda"><svg viewBox="0 0 24 24" aria-hidden="true">
@@ -134,11 +134,10 @@
                     </svg><span class="sr-only">Buscar recurso</span><input class="campo-busqueda" id="buscar"
                         type="search" disabled placeholder="Buscar por nombre o zona…"></label>
                 <div class="filtros" aria-label="Filtrar por categoría"><button type="button" class="filtro"
-                        data-filtro="todos" aria-pressed="true" disabled>Todos</button><button type="button"
-                        class="filtro" data-filtro="universidad" aria-pressed="false" disabled>UNLP</button><button
-                        type="button" class="filtro" data-filtro="centro" aria-pressed="false"
-                        disabled>Centros</button><button type="button" class="filtro" data-filtro="hospital"
-                        aria-pressed="false" disabled>Hospitales</button></div>
+                        data-filtro="todos" aria-pressed="true">Todos</button><button type="button"
+                        class="filtro" data-filtro="universidad" aria-pressed="false">UNLP</button><button
+                        type="button" class="filtro" data-filtro="centro" aria-pressed="false">Centros</button><button type="button" class="filtro" data-filtro="hospital"
+                        aria-pressed="false">Hospitales</button></div>
             </div>
             <p class="nota-prototipo directorio__nota-prototipo" id="demo-directorio">Buscador y filtros ilustrativos.
                 Todos los recursos se muestran a continuación.</p>
