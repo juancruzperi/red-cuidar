@@ -952,6 +952,8 @@ h1 em {
     gap: var(--espacio-sm);
     align-items: start;
 }
-.herramientas .seccion-cabecera > p {
+.herramientas__descripcion {
+    margin-top: var(--espacio-sm);
+    color: var(--color-texto-secundario);
     max-width: 65ch;
 }
