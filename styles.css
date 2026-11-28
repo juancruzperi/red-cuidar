@@ -86,13 +86,11 @@ h1 em { color: var(--color-accion); font-style: normal; }
 .orbita--exterior { width: 166px; height: 166px; border: 1px solid #8dcfc6; background: #d8efea; }
 .orbita--media { width: 134px; height: 134px; border: 1px solid #76beb4; background: #bfe4dc; }
 .orbita--interior { width: 102px; height: 102px; border: 1px solid #63b5a9; background: #9ed9ce; }
-.respiracion__centro { width: 76px; height: 76px; background: var(--color-contencion); color: var(--color-fondo); display: grid; place-items: center; transition: transform 4s linear; }
-.pasos-respiracion[data-fase="inhalar"] .respiracion__centro { transform: scale(1.63); }
-.pasos-respiracion[data-fase="exhalar"] .respiracion__centro { transform: scale(1); }
+.respiracion__centro { width: 76px; height: 76px; background: var(--color-contencion); color: var(--color-fondo); display: grid; place-items: center; }
 .respiracion__fase { font-weight: 700; color: var(--color-contencion); }
 .respiracion__texto { font-size: var(--texto-pequeño); color: var(--color-texto-secundario); max-width: 29ch; }
 .btn--respirar { background: var(--color-fondo); color: var(--color-contencion); border-color: #a9d3cb; margin-top: var(--espacio-sm); width: 100%; }
-.btn--respirar:hover { border-color: var(--color-contencion); }
+.btn--respirar:not(:disabled):hover { border-color: var(--color-contencion); }
 .seccion-cabecera { display: grid; gap: var(--espacio-sm); align-items: end; margin-bottom: var(--espacio-lg); }
 .seccion-cabecera h2, .sobre-red h2, .footer h2 { margin-top: var(--espacio-sm); }
 .seccion-cabecera > p { color: var(--color-texto-secundario); max-width: 48ch; }
@@ -133,7 +131,6 @@ h1 em { color: var(--color-accion); font-style: normal; }
   .imagen-recurso { min-height: 100%; }
   .tarjeta-recurso__contenido { padding: var(--espacio-lg) var(--espacio-md); }
 }
-.sin-resultados { background: var(--color-fondo); padding: var(--espacio-lg); border-radius: var(--radio-tarjeta); }
 .sobre-red { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--espacio-lg); background: var(--color-superficie-auxilio); border-radius: var(--radio-tarjeta); padding: var(--espacio-lg) var(--espacio-md); }
 .sobre-red > div:last-child { display: grid; gap: var(--espacio-md); color: var(--color-texto-secundario); }
 .sobre-red .nota { margin: 0; }
@@ -184,3 +181,10 @@ h1 em { color: var(--color-accion); font-style: normal; }
   .footer__telefonos { grid-column: 6 / 12; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* Controles ilustrativos: visibles, sin comportamiento programado. */
+.btn:disabled, .filtro:disabled, .campo-busqueda:disabled { cursor: not-allowed; opacity: 1; }
+.campo-busqueda:disabled { -webkit-text-fill-color: var(--color-texto-secundario); }
+.busqueda:has(.campo-busqueda:disabled) { cursor: not-allowed; }
+.nota-prototipo { font-size: var(--texto-pequeño); color: var(--color-texto-secundario); line-height: 1.4; }
+.directorio__nota-prototipo { margin-bottom: var(--espacio-md); }
